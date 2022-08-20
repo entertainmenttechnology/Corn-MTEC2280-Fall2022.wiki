@@ -12,7 +12,7 @@ Location: Online, via Zoom and On-Campus in Voorhees V-225
 Professor: Josh Corn          
 Course site: [https://github.com/entertainmenttechnology/Corn-MTEC2280-Fall2022](https://github.com/entertainmenttechnology/Corn-MTEC2280-Fall2022)       
 Zoom link: [https://us02web.zoom.us/j/87986069702?pwd=VUl0TlVBVjJiTkxUSDNDdDVSTzh5Zz09](https://us02web.zoom.us/j/87986069702?pwd=VUl0TlVBVjJiTkxUSDNDdDVSTzh5Zz09)  
-Slack: [https://MTEC2280-FA22-MW.slack.com](https://MTEC2280-FA22-MW.slack.com)        
+Slack: [https://mtec2280-fa22-mw.slack.com](https://mtec2280-fa22-mw.slack.com)        
 Email: [JCorn@citytech.cuny.edu](mailto:JCorn@citytech.cuny.edu)        
 Office hours: Wednesdays 2-3PM, Fridays 2-3PM + by appointment        
 Sign up for office hour time slots through the Calendly link: [https://calendly.com/jcorn-mtec](https://calendly.com/jcorn-mtec)        
