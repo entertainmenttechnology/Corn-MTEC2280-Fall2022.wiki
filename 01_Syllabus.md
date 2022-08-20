@@ -135,7 +135,7 @@ TECHNIQUE
 * Variables and data types, arithmetic 
    
    
-**WEEK 2 (ZOOM): W 9/7 (NO CLASS ON 9/5)** 
+**WEEK 2 (ZOOM): W 9/7 (NO CLASS ON 9/5)**   
 TOPIC   
 * Interactive Images and Drawing Machines   
 * Git Hub Review 
