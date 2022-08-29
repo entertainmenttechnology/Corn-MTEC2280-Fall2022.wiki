@@ -242,7 +242,7 @@ TECHNIQUE
 * Serial communication from Processing to Arduino. 
    
    
-**WEEK 13 (ZOOM): M 11/21 + W 11/23**    
+**WEEK 13: M 11/21 (IN-PERSON) + W 11/23 (ZOOM)**    
 TOPIC   
 * Survey of simple sensors + DIY sensors         
 * Design mission: multi-sensor implementation  
