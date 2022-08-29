@@ -19,7 +19,7 @@ There are two ways of purchasing the kit:
 (1) [Piezo Transducer](https://www.digikey.com/product-detail/en/TP124005-2/2104-TP124005-2CT-ND/10288171)    
 (1) [10k Ohm Potentiometer](https://www.digikey.com/product-detail/en/P160KN2-0QA25B10K/987-1715-ND/5957459)    
 (1) [Photo Cell](https://www.digikey.com/product-detail/en/161/1528-2141-ND/7244927)    
-(1) [Servomotor, RC (Hobby) 5VDC](https://www.digikey.com/en/products/detail/adafruit-industries-llc/169/5154651) (if ordering from elsewhere, make sure solderless connector is included)    
+(1) [Servomotor, RC (Hobby) 5VDC](https://www.digikey.com/en/products/detail/dfrobot/SER0006/7597224) (if ordering from elsewhere, make sure solderless connector is included)    
 (1) [Jumper Wire Male to Male 6" - 28 AWG](https://www.digikey.com/product-detail/en/PRT-12795/1568-1512-ND/5993860)    
 (1) [Jumper Wire Female to Female 6" - 28 AWG](https://www.digikey.com/product-detail/en/PRT-12796/1568-1513-ND/5993861)    
 (4) [Tactile Switch Through Hole](https://www.digikey.com/en/products/detail/e-switch/TL1105EF100Q/378962) (or any switches w/ similar specs)   
