@@ -9,7 +9,7 @@ There are two ways of purchasing the kit:
 
 
 ***
-(1) [Arduino Uno SMD R3 ATmega328](https://www.digikey.com/product-detail/en/A000073/1050-1041-ND/3476357) (or off-brand R3 compatible)    
+(1) [Arduino Uno R3 ATmega328](https://www.digikey.com/en/products/detail/arduino/A000066/2784006) (or off-brand R3 compatible)    
 (1) [USB 2.0 Cable A Male to B Male 6'](https://www.digikey.com/product-detail/en/3021007-06/Q364-ND/1531291) (shorter length ok. longer gives more room to work with.)    
 (1) [Solderless Breadboard - 830 Tie Points](https://www.digikey.com/product-detail/en/239/1528-2143-ND/7244929) (half-sized breadboard also ok, full-sized more ideal)    
 (10) [220 Ohms ±5% Through Hole Resistor](https://www.digikey.com/product-detail/en/CFR25J220R/A141517CT-ND/9648730)    
@@ -19,7 +19,7 @@ There are two ways of purchasing the kit:
 (1) [Piezo Transducer](https://www.digikey.com/product-detail/en/TP124005-2/2104-TP124005-2CT-ND/10288171)    
 (1) [10k Ohm Potentiometer](https://www.digikey.com/product-detail/en/P160KN2-0QA25B10K/987-1715-ND/5957459)    
 (1) [Photo Cell](https://www.digikey.com/product-detail/en/161/1528-2141-ND/7244927)    
-(1) [Servomotor, RC (Hobby) 5VDC](https://www.digikey.com/product-detail/en/169/1528-1076-ND/5154651) (if ordering from elsewhere, make sure solderless connector is included)    
+(1) [Servomotor, RC (Hobby) 5VDC](https://www.digikey.com/en/products/detail/adafruit-industries-llc/169/5154651) (if ordering from elsewhere, make sure solderless connector is included)    
 (1) [Jumper Wire Male to Male 6" - 28 AWG](https://www.digikey.com/product-detail/en/PRT-12795/1568-1512-ND/5993860)    
 (1) [Jumper Wire Female to Female 6" - 28 AWG](https://www.digikey.com/product-detail/en/PRT-12796/1568-1513-ND/5993861)    
 (4) [Tactile Switch Through Hole](https://www.digikey.com/en/products/detail/e-switch/TL1105EF100Q/378962) (or any switches w/ similar specs)   
