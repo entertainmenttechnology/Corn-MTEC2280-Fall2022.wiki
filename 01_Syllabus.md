@@ -126,22 +126,23 @@ TOPIC
 * What is Interactivity?  
 * Starting to define our terms  
 (Interactive vs Reactive vs Participatory vs Generative; What can we do differently with code?)   
-* Beginning with Algorithms   
+* Interactive Images and Drawing Machines 
+
   
 TECHNIQUE  
 * Introduction to Processing IDE, structure, syntax
 * Drawing: coordinates, points, lines, primitives, colors
 * Flow: setup and draw, code blocks  
-* Variables and data types, arithmetic 
+* Basic mouse input: mouseX, mouseY, pmouseX, pmouseY     
    
    
 **WEEK 2 (ZOOM): W 9/7 (NO CLASS ON 9/5)**   
 TOPIC   
-* Interactive Images and Drawing Machines   
+* Beginning with Algorithms   
 * Git Hub Review 
   
 TECHNIQUE    
-* Basic mouse input: mouseX, mouseY, pmouseX, pmouseY     
+* Variables and data types, arithmetic 
 * If statements and conditionals  
   
 
