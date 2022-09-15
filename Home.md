@@ -9,3 +9,4 @@ Check out the sidebar for access to resources, class notes/assignments and more!
 
 ## Student GitHub Repositories:
 [Angelina](https://github.com/angelinasantiago/InsAndOuts_AngelinaSantiago)
+[Jordan](https://github.com/SleepyNightMight/InsAndOuts_Jordan)
