@@ -284,7 +284,7 @@ TECHNIQUE
 * Work on final projects  
    
    
-**WEEK 17 (IN-PERSON): M 12/19 + W 12/21**    
+**WEEK 17 (IN-PERSON): M 12/19**    
 **FINAL PROJECTS DUE: Project Presentations / Critiques**   
    
    
