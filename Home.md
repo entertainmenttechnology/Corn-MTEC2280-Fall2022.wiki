@@ -8,5 +8,7 @@ Here is the Zoom link for our class: https://us02web.zoom.us/j/87986069702?pwd=V
 Check out the sidebar for access to resources, class notes/assignments and more!
 
 ## Student GitHub Repositories:
-[Angelina](https://github.com/angelinasantiago/InsAndOuts_AngelinaSantiago)
-[Jordan](https://github.com/SleepyNightMight/InsAndOuts_Jordan)
+[Angelina](https://github.com/angelinasantiago/InsAndOuts_AngelinaSantiago)   
+[Jordan](https://github.com/SleepyNightMight/InsAndOuts_Jordan)   
+[Keyon](https://github.com/Keyon19/Keyon_Gray_Mtec2280_Corn_Fall2022)   
+[Marlen](https://github.com/MarlenXique/InsAndOuts_Marlen)   
