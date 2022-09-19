@@ -9,7 +9,7 @@ Check out the sidebar for access to resources, class notes/assignments and more!
 
 ## Student GitHub Repositories:
 [Angelina](https://github.com/angelinasantiago/InsAndOuts_AngelinaSantiago)   
-[Ashanti](https://github.com/ashantisease19/Ashanti-s_InsandOuts_Assignments-MTEC2280-)
+[Ashanti](https://github.com/ashantisease19/Ashanti-s_InsandOuts_Assignments-MTEC2280-)   
 [Jordan](https://github.com/SleepyNightMight/InsAndOuts_Jordan)   
 [Kevin](https://github.com/Kevinp1402/InsAndOuts_Kevin)   
 [Keyon](https://github.com/Keyon19/Keyon_Gray_Mtec2280_Corn_Fall2022)   
