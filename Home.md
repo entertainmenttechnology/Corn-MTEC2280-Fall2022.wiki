@@ -10,6 +10,7 @@ Check out the sidebar for access to resources, class notes/assignments and more!
 ## Student GitHub Repositories:
 [Angelina](https://github.com/angelinasantiago/InsAndOuts_AngelinaSantiago)   
 [Jordan](https://github.com/SleepyNightMight/InsAndOuts_Jordan)   
+[Kevin](https://github.com/Kevinp1402/InsAndOuts_Kevin)   
 [Keyon](https://github.com/Keyon19/Keyon_Gray_Mtec2280_Corn_Fall2022)   
 [Marlen](https://github.com/MarlenXique/InsAndOuts_Marlen)   
 [Stephany](https://github.com/sip227/InsandOuts_Stephany)   
