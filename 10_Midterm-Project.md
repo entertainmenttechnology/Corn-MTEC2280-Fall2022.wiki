@@ -28,8 +28,8 @@ _In Processing, complete an interactive work inspired by your chosen theme, choo
 
   
 **Due Dates:**
-* **Monday, 10/12 First Work in Progress Draft due.** These sketches must be run-able. Push to GitHub with file name "Midterm_WIP_1"   
-* **Wednesday, 10/17 Second Work in Progress Draft due.** These sketches must be run-able and show substantial progress from previous week. Push to GitHub with file name "Midterm_WIP_2"     
+* **Wednesday, 10/12 First Work in Progress Draft due.** These sketches must be run-able. Push to GitHub with file name "Midterm_WIP_1"   
+* **Monday, 10/17 Second Work in Progress Draft due.** These sketches must be run-able and show substantial progress from previous week. Push to GitHub with file name "Midterm_WIP_2"     
 * **Monday, 10/24 Completed Midterm Projects due.** Push to GitHub with file name "Midterm_Final". Project critiques will be held on this day.
 
 _Note that there will no further short studies due through 10/24, with the exception of optional extra credit assignments._
