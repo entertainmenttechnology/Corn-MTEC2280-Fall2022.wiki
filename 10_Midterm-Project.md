@@ -9,7 +9,7 @@ _In Processing, complete an interactive work inspired by your chosen theme, choo
 **Projects must include:**   
 *  Use of the random function, at least one time in your code.    
 *  Conditional statements.  
-*  At least two original (user-defined) functions OR an original class (that you've created) using Object Oriented Programming (we will discuss this topic on 3/17).              
+*  At least two original (user-defined) functions OR an original class (that you've created) using Object Oriented Programming (we will discuss this topic on 10/17).              
 *  At least one array.  
 *  A function to start over from the beginning, without exiting the program.    
 *  Significant iteration of prior work from this semester (as in, a prior short study cannot be handed in as this midterm project without substantial modification of that prior work).       
