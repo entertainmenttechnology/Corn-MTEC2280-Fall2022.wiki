@@ -204,7 +204,7 @@ TECHNIQUE
 * Arrays of Objects  
    
    
-**WEEK 9 (IN-PERSON): M 10/24 (Midterm Projects Due) + W 10/26**   
+**WEEK 9 (ZOOM): M 10/24 (Midterm Projects Due) + W 10/26**   
 TOPIC 
 * Midterm Project Critiques 
 * Physical Computing: Connecting Physical and Digital
