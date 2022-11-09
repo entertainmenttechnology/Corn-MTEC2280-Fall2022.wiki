@@ -22,7 +22,7 @@ Want to explore a new sensor outside of your kit? Consider a [tilt sensor](https
 **But what should I make???:**    
 This project should be driven by your interests! It can be practical, design-driven, art-driven, absurd... it's up to you to drive it. Some ideas might include: a custom, sensor-based controller for interactive visuals or a simple game in Processing; an object-based controller for sound or video (output via Processing); or a standalone interactive object or sculpture. Consider found objects and cheap materials around you, including cardboard, fabric, plastic food containers, etc. Here's [a link to a range of enclosure ideas](https://itp.nyu.edu/fab/intro_fab/week-4-enclosures/) from our friends at NYU. Consider using your home environment (embedding sensors to make an interactive door, chair, mirror, kitchen table, etc.) You may build off of your midterm or a prior short study for this project.   
 
-## To Include in Your Proposal (**Due Wednesday 4/28**):   
+## To Include in Your Proposal (**Due Wednesday 11/16**):   
 _All of the items below must be complete for the proposal to receive a green light:_ 
 * A brief description of the concept and inspiration for the project.  
 * What does it look like? Include a preliminary sketch of the project (hand-drawn or digital).
@@ -32,10 +32,10 @@ _All of the items below must be complete for the proposal to receive a green lig
 * Include at least 3 links to precedent research (other projects with technical, conceptual, or aesthetic overlap).   
 * Create a calendar of tasks: Outline the steps for completing the project, with a proposed week by week timeline. Include any research, tutorials to complete, project iterations, and testing.              
    
-_**Send proposals before class on 4/28 via Slack, as a PDF labeled as YourName_FinalProjectProposal.PDF.**_  
+_**Send proposals before class on 11/16 via Slack, as a PDF labeled as YourName_FinalProjectProposal.PDF.**_  
 
-## Final Presentation (**Due Wednesday 5/19 or Friday 5/21, depending on sign up**):     
-* Your final presentation is to be 8 minutes long and must include:   
+## Final Presentation (**Due Monday 12/19**):     
+* Your final presentation is to be 10 minutes long and must include:   
   * a final brief description of your project: 
   	* What is the project concept?
   	* How do you use it?
@@ -50,7 +50,7 @@ _**Send proposals before class on 4/28 via Slack, as a PDF labeled as YourName_F
   	* What challenges did you have along the way
   	* What would you differently or can improve upon?
   
-## Final Deliverables (**Due Friday 5/21**): 
+## Final Deliverables (**Due Monday 12/19**): 
 * Your final presentation compressed into a PDF and sent via Slack.
 * Short video documenting the project in action
 * Final code submitted to GitHub as "FinalProject_title" 
@@ -62,31 +62,11 @@ _**Send proposals before class on 4/28 via Slack, as a PDF labeled as YourName_F
    
 
 ## Important Dates   
-* W 4/28 - Project proposal due      
-* W 5/5 - WIP check in due 
-* W 5/12 - System prototype presentation
-* W 5/19 or F 5/21 -  Projects due / critiques / final deliverables due   
-
-## Presentation Order  
-* **W 5/19**    
-Mamadou   
-Shanice   
-Sahan   
-Harrison   
-Mohamed   
-Ling Mei   
-Camille   
-
-* **F 5/21**   
-Paola   
-Zarina   
-Paolo   
-Arash   
-Steven   
-Karla   
-Cody   
-Max   
-
+* W 11/16 - Project proposal due      
+* M 11/28 - WIP check in due 
+* M 12/05 - System prototype presentation
+* M 12/12 - WIP check in due
+* M 12/19 -  Projects due / critiques / final deliverables due   
 
 
  ## Additional Fabrication Tips and Resources 
